@@ -220,7 +220,7 @@ modules:
       # Flatpak metadata (icons, desktop file, appdata)
       - type: archive
         url: https://github.com/Voxelum/flatpak-metadata/releases/download/v0.76.0/archive.tar.gz
-        sha256: e434ec97fca8248cb8ecbf7ad6a9771c1f54bb1284480e5e8567e5e8039c3c4c
+        sha256: ba6c6d05e12e8d8c02b90d8f30248560c486e62fd5a9af22b1d49d2ddef9173f
         dest: metadata
         x-checker-data:
           type: json
