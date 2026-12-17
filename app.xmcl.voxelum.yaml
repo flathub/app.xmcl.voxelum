@@ -9,8 +9,7 @@ command: xmcl-wrapper.sh
 
 finish-args:
   - --share=ipc
-  - --socket=wayland
-  - --socket=fallback-x11
+  - --socket=x11
   - --device=all
   - --share=network
   - --socket=pulseaudio
@@ -179,6 +178,11 @@ modules:
             if [[ "$XDG_SESSION_TYPE" == "wayland" ]] && [ -S "${XDG_RUNTIME_DIR}/${WAYLAND_DISPLAY:-wayland-0}" ]; then
                 ARGS+=("--ozone-platform-hint=auto")
                 ARGS+=("--enable-wayland-ime")
+            else
+                unset WAYLAND_DISPLAY
+                unset EGL_PLATFORM
+                export ELECTRON_OZONE_PLATFORM_HINT=x11
+                ARGS+=("--ozone-platform=x11")
             fi
 
             exec zypak-wrapper /app/opt/xmcl/xmcl "${ARGS[@]}" "$@"
