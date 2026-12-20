@@ -208,8 +208,8 @@ modules:
 
       # Latest XMCL release
       - type: archive
-        url: https://github.com/Voxelum/x-minecraft-launcher/releases/download/v0.77.2/xmcl-0.77.2-x64.tar.xz
-        sha256: 631ec62dcce7a524fd60fe08d5ea309808d9d374a6303c5dfb76faf79762b889
+        url: https://github.com/Voxelum/x-minecraft-launcher/releases/download/v0.77.3/xmcl-0.77.3-x64.tar.xz
+        sha256: 074b8417d7294d3ed72de618ed216a02d406074ab3165571ca5ae50d8cb41783
         x-checker-data:
           type: json
           url: https://api.github.com/repos/Voxelum/x-minecraft-launcher/releases/latest
@@ -219,8 +219,8 @@ modules:
 
       # Flatpak metadata (icons, desktop file, appdata)
       - type: archive
-        url: https://github.com/Voxelum/flatpak-metadata/releases/download/v0.77.2/archive.tar.gz
-        sha256: 488378fb319a764ca1634cc894274f7519b28e06157d59c9bdc4672e9a3d8ef9
+        url: https://github.com/Voxelum/flatpak-metadata/releases/download/v0.77.3/archive.tar.gz
+        sha256: b4a409aee5b5629dea67c3b682f3a906d9d31686613b5f4c005cb34d50d4e8a5
         dest: metadata
         x-checker-data:
           type: json
